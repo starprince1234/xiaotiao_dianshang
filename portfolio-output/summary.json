@@ -1,0 +1,33 @@
+{
+  "name": "BigTallPlus 主题（基于 Grocery and Organic Store 二次开发）",
+  "slug": "bigtallplus-wordpress-theme",
+  "type": "WordPress 区块主题（Block Theme / Full Site Editing）",
+  "status": "已上线",
+  "role": "全栈/主题工程师（独立开发）",
+  "description": "面向 BigTallPlus 电商品牌的 WordPress 区块主题，基于 TemplateHouse 的 Grocery and Organic Store v1.0.4 进行品牌化二次开发；扩展了基于 Ultimate Member 的注册/登录页面流程、Max Mega Menu 多级垂直菜单 CSS 覆盖层、WooCommerce 区块样式与色板，并通过 SFTP 部署至 SiteGround。",
+  "techStack": {
+    "language": ["PHP 7.0+", "JavaScript (浏览器原生)", "HTML", "CSS"],
+    "platform": ["WordPress 6.x", "WooCommerce"],
+    "themeArchitecture": ["Full Site Editing (FSE)", "theme.json v3", "Block Patterns", "Block Templates", "Block Styles"],
+    "plugins": ["Ultimate Member", "Max Mega Menu", "SMTP（具体插件{待补充}）"],
+    "frontendLibraries": ["AOS (Animate On Scroll)"],
+    "fonts": ["Inter", "Public Sans", "Quicksand", "Sora", "Urbanist（变量字体，自托管 TTF）"],
+    "deployment": ["SiteGround 主机", "VS Code SFTP 扩展"]
+  },
+  "highlights": [
+    "在区块主题之上实现了登录/注册页面的自动建页与短代码注入机制（btplus_ensure_um_auth_pages）",
+    "完成 ~80+ 自定义 Block Style 与 11 套色彩风格变体，覆盖 WooCommerce 商品/分类/排序等核心区块",
+    "针对 Max Mega Menu 设计了纯 CSS 的多级垂直浮出菜单覆盖层，可一键回滚",
+    "提供 11 套 styles/*.json 全局风格切换，所有色板均使用品牌主色 #233a95 与辅色 #F8C519",
+    "FSE 全栈：22 个 Block Patterns + 19 个区块模板覆盖首页、商品详情、购物车、结算、博客、404 等主要场景"
+  ],
+  "liveUrl": "https://bigtallplus.com/",
+  "githubUrl": "{待补充}",
+  "screenshots": [],
+  "createdAt": "{待补充}",
+  "updatedAt": "{待补充}",
+  "license": {
+    "baseTheme": "GPL v2 or later（继承自 Grocery and Organic Store / TemplateHouse）",
+    "customizationLayer": "{待补充}"
+  }
+}

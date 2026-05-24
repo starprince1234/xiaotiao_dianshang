@@ -1,0 +1,98 @@
+/* Styling UM forms inside Popup Maker to be compact and full-width */
+.pum .um,
+.pum .um-form {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+
+.pum .um .um-form {
+	max-width: 480px;
+	margin: 0 auto;
+}
+
+.pum .um .um-field {
+	margin-bottom: 14px;
+}
+
+.pum .um .um-field-label {
+	font-weight: 600;
+	margin-bottom: 6px;
+	color: #1d1d1d;
+}
+
+.pum .um input[type="text"],
+.pum .um input[type="email"],
+.pum .um input[type="password"],
+.pum .um input[type="url"],
+.pum .um input[type="tel"],
+.pum .um textarea,
+.pum .um select {
+	width: 100%;
+	padding: 12px;
+	border: 1px solid #d1d1d1;
+	border-radius: 4px;
+	background: #fff;
+	box-shadow: none;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pum .um input:focus,
+.pum .um textarea:focus,
+.pum .um select:focus {
+	border-color: #0073aa;
+	box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.15);
+	outline: none;
+}
+
+.pum .um .um-button,
+.pum .um input[type="submit"],
+.pum .um button[type="submit"] {
+	width: 100%;
+	padding: 12px;
+	border: none;
+	border-radius: 4px;
+	background: #0073aa;
+	color: #fff;
+	font-weight: 700;
+	text-transform: none;
+	cursor: pointer;
+	transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.pum .um .um-button:hover,
+.pum .um input[type="submit"]:hover,
+.pum .um button[type="submit"]:hover {
+	background: #005f8d;
+}
+
+.pum .um .um-button:active,
+.pum .um input[type="submit"]:active,
+.pum .um button[type="submit"]:active {
+	transform: translateY(1px);
+}
+
+.pum .um .um-col-1,
+.pum .um .um-col-2 {
+	float: none;
+	width: 100%;
+}
+
+.pum .um .um-clear {
+	clear: both;
+}
+
+.pum .um .um-alt {
+	margin-top: 12px;
+	text-align: center;
+}
+
+.pum .um .um-error-block,
+.pum .um .um-notice {
+	margin-bottom: 12px;
+	border-radius: 4px;
+}
+
+.pum .um .um-tip {
+	display: none; /* hide default wide tooltips in modal context */
+}

@@ -1,0 +1,653 @@
+/*
+Theme Name: Grocery and Organic Store
+Theme URI: https://www.templatehouse.net/themes/grocery-store-wordpress-theme/
+Author: TemplateHouse
+Author URI: https://www.templatehouse.net/
+Description: Grocery and Organic Store is a Clean Multi-purpose WooCommerce WordPress Theme comes with Product Filter, Ajax Search, Ajax Add to Cart, Quick View, Bought Together, Compare , Wishlist , Mini Cart etc.. . It was built for multipurpose shops like mega store, grocery store, super market, organic shop and online stores selling products like beverages, vegetables, fruits, ice creams, paste, herbs, juice, meat, cold drinks, sausages, cocktails, soft drinks, cookies, electronics gadgets, shoes, watches, sport wears, baby products, skincare products, modern arts, etc. NeGrocery and Organic Storest comes along with Elementor page builder. The most powerful Page Builder providing you with an advanced handy tool with drag and drop mode to customize your pages on the front end. A User-friendly & real-time customizer helps you design the desired website fast and review your results instantly.. Creative Design: Grocery and Organic Store is a bold theme that organizing content to follow natural eyes, striking balance between beautiful and visual hierarchy. Drag and drop facility always helpful and comfortable while customizing the pages on the fronted. Elementor is the most powerful page builder gives you a handy tool to do that with no efforts. Changing any front-end is simple and easy for anyone without any prior coding knowledge.
+Tags: blog, one-column, custom-background, custom-colors, custom-logo, custom-menu, editor-style, featured-images, e-commerce, full-site-editing, block-patterns, full-width-template, rtl-language-support, threaded-comments, translation-ready, block-styles, wide-blocks
+Version: 1.0.4
+Requires at least: 5.9
+Tested up to: 6.8
+Requires PHP: 7.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: grocery-and-organic-store
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+*/
+.entry-content.wp-block-post-content a,
+.wp-block-comment-content a,
+p a {
+  text-decoration: underline;
+}
+/* -------------------- WooCommerce -------------------- */
+.grocery-and-organic-store-categories-dropdown .wp-block-categories__label {
+  display: none;
+}
+.grocery-and-organic-store-categories-dropdown .wp-block-categories-dropdown select {
+  appearance: none;
+  border: none;
+  outline: none;
+  color: var(--wp--preset--color--light);
+  font-size: var(--wp--preset--font-size--normal);
+  font-family: var(--wp--preset--font-family--inter);
+  background-color: inherit;
+  font-weight: 400;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.grocery-and-organic-store-categories-dropdown select option {
+  padding: 5px 8px !important;
+  color: var(--wp--preset--color--foreground);
+}
+.grocery-and-organic-store-categories-dropdown .wp-block-categories-dropdown button {
+  outline: none;
+  border: none;
+  cursor: pointer;
+  background-color: var(--wp--preset--color--transparent);
+}
+.grocery-and-organic-store-categories-dropdown .wp-block-categories-dropdown button > svg {
+  fill: var(--wp--preset--color--light);
+}
+.grocery-and-organic-store-categories-dropdown .wp-block-categories-dropdown button > svg:hover {
+  fill: var(--wp--preset--color--secondary);
+}
+/* Slider Marquee */
+.grocery-and-organic-store-marquee-wrapper {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+.grocery-and-organic-store-marquee-content {
+  position: relative;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  gap: 2rem;
+  padding-right: 2rem;
+  animation: grocery-and-organic-store-marquee 15s linear infinite;
+  flex-wrap: nowrap;
+  display: flex;
+  flex-wrap: nowrap;
+}
+.grocery-and-organic-store-marquee-content:hover {
+  animation-play-state: paused;
+}
+.grocery-and-organic-store-marquee-wrapper .grocery-and-organic-store-marquee-content.block-editor-block-list__block,
+.grocery-and-organic-store-marquee-content.block-editor-block-list__block {
+  animation: none;
+}
+.grocery-and-organic-store-marquee-content p {
+  overflow: hidden;
+  position: relative;
+  display: inline-block;
+  flex: 1 0 auto;
+  margin-block-start: 0;
+  white-space: nowrap;
+  flex: 1 0 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.grocery-and-organic-store-marquee-content p:before {
+  content: url(assets/images/union.svg);
+  margin-right: 1em;
+  font-size: var(--wp--preset--font-size--large);
+}
+@keyframes grocery-and-organic-store-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+/* ********** Page List ********** */
+ul.grocery-and-organic-store-page-list-padding {
+  padding: 0px;
+}
+/* ********** Contact Form 7 ********** */
+.wpcf7 form input {
+  padding: 1em;
+  font-size: var(--wp--preset--font-size--normal);
+  color: var(--wp--preset--color--foreground);
+  width: -webkit-fill-available;
+  border: none;
+  outline: none;
+}
+.wpcf7 form input[type="submit"] {
+  background-color: var(--wp--preset--color--primary);
+  color: var(--wp--preset--color--light);
+  padding: 1em;
+}
+.wpcf7 form input[type="submit"]:hover {
+  background-color: var(--wp--preset--color--secondary);
+  color: var(--wp--preset--color--dark-shade);
+}
+/* contact Newsletter 1 */
+.grocery-and-organic-store-contact-newsletter-1 form p input,
+.grocery-and-organic-store-contact-newsletter-1 form p textarea {
+  padding: 10px;
+  margin-bottom: 1em;
+  font-size: var(--wp--preset--font-size--normal);
+  border: 1px solid var(--wp--preset--color--dark-shade);
+  width: -webkit-fill-available;
+}
+.grocery-and-organic-store-contact-newsletter-1 form p input[type="submit"] {
+  padding: 10px;
+  font-size: var(--wp--preset--font-size--medium) !important;
+  background: var(--wp--preset--color--primary);
+  color: var(--wp--preset--color--light);
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-1 form p input[type="submit"]:hover {
+  padding: 10px;
+  font-size: var(--wp--preset--font-size--medium) !important;
+  background: var(--wp--preset--color--secondary);
+  color: var(--wp--preset--color--light);
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+/* contact Newsletter 2 */
+.grocery-and-organic-store-contact-newsletter-2 form {
+  position: relative;
+  width: 100%;
+}
+.grocery-and-organic-store-contact-newsletter-2 form p input {
+  padding: 12px;
+  margin-bottom: 5px;
+  font-size: var(--wp--preset--font-size--normal);
+  color: var(--wp--preset--color--dark-shade);
+  border: 1px solid var(--wp--preset--color--border-color);
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-2 form p textarea {
+  padding: 12px;
+  margin-bottom: 5px;
+  font-size: var(--wp--preset--font-size--normal);
+  border: 1px solid var(--wp--preset--color--border-color);
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-2 form p input[type="submit"] {
+  position: absolute;
+  top: 0%;
+  right: 0%;
+  padding: 12px;
+  font-size: var(--wp--preset--font-size--normal) !important;
+  background: var(--wp--preset--color--primary);
+  color: var(--wp--preset--color--light);
+  width: fit-content;
+  border: 1px solid var(--wp--preset--color--primary);
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-2 form p input[type="submit"]:hover {
+  background: var(--wp--preset--color--secondary);
+  color: var(--wp--preset--color--light);
+  border: 1px solid var(--wp--preset--color--secondary);
+  transition: all 0.2s ease-in-out;
+}
+/* contact Newsletter 3 - Rounded */
+.grocery-and-organic-store-contact-newsletter-3 form {
+  position: relative;
+  width: 100%;
+}
+.grocery-and-organic-store-contact-newsletter-3 form p input {
+  padding: 13px;
+  margin-bottom: 5px;
+  font-size: var(--wp--preset--font-size--normal);
+  color: var(--wp--preset--color--dark-shade);
+  border: 1px solid var(--wp--preset--color--border-color);
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 100px;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-3 form p textarea {
+  padding: 12px;
+  margin-bottom: 5px;
+  font-size: var(--wp--preset--font-size--normal);
+  border: 1px solid var(--wp--preset--color--border-color);
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 100px;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-3 form p input[type="submit"] {
+  position: absolute;
+  top: 0%;
+  right: 0%;
+  padding: 13px;
+  font-size: var(--wp--preset--font-size--normal) !important;
+  background: var(--wp--preset--color--primary);
+  color: var(--wp--preset--color--light);
+  width: fit-content;
+  border: 1px solid var(--wp--preset--color--primary);
+  border-radius: 100px;
+  transition: all 0.2s ease-in-out;
+}
+.grocery-and-organic-store-contact-newsletter-3 form p input[type="submit"]:hover {
+  background: var(--wp--preset--color--secondary);
+  color: var(--wp--preset--color--light);
+  border: 1px solid var(--wp--preset--color--secondary);
+  transition: all 0.2s ease-in-out;
+}
+/* contact Newsletter 4 */
+.grocery-and-organic-store-contact-newsletter-4 form p input,
+.grocery-and-organic-store-contact-newsletter-4 form p textarea {
+  padding: 10px;
+  margin-bottom: 5px;
+  font-size: var(--wp--preset--font-size--normal);
+  border: 1px solid var(--wp--preset--color--light);
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 100px;
+}
+.grocery-and-organic-store-contact-newsletter-4 form p input[type="submit"] {
+  padding: 10px;
+  font-size: var(--wp--preset--font-size--medium) !important;
+  background: var(--wp--preset--color--primary);
+  color: var(--wp--preset--color--light);
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 100px;
+}
+.grocery-and-organic-store-contact-newsletter-4 form p input[type="submit"]:hover {
+  padding: 10px;
+  font-size: var(--wp--preset--font-size--medium) !important;
+  background: var(--wp--preset--color--secondary);
+  color: var(--wp--preset--color--light);
+  border: 1px solid var(--wp--preset--color--secondary);
+  width: 100%;
+}
+/* Product Categories */
+.wp-block-group.grocery-and-organic-store-product-group-wrapper .wp-block-group.is-style-grocery-and-organic-store-product-group img.attachment-woocommerce_single,
+.wp-block-group.is-style-grocery-and-organic-store-product-group .wp-block-button.wc-block-components-product-button {
+  transition: all 0.2s ease-in-out;
+}
+.wp-block-group.grocery-and-organic-store-product-group-wrapper:hover .wp-block-group.is-style-grocery-and-organic-store-product-group img.attachment-woocommerce_single {
+  opacity: 0.6;
+}
+.wp-block-group.is-style-grocery-and-organic-store-product-wrapper:hover .wp-block-group.is-style-grocery-and-organic-store-product-group img.attachment-woocommerce_single {
+  opacity: 0.6;
+}
+.wp-block-group.grocery-and-organic-store-product-group-wrapper:hover .wp-block-button.wc-block-components-product-button {
+  bottom: 13px;
+  opacity: 1;
+}
+.wp-block-group.is-style-grocery-and-organic-store-product-group {
+  position: relative;
+  overflow: hidden;
+}
+.wp-block-group.is-style-grocery-and-organic-store-product-group .wp-block-button.wc-block-components-product-button {
+  position: absolute;
+  bottom: -100px;
+  width: 90%;
+  left: 5%;
+  opacity: 0;
+}
+
+.wp-block-group.is-style-grocery-and-organic-store-product-wrapper:hover .wp-block-button.wc-block-components-product-button .wp-block-button__link:hover {
+  background-color: var(--wp--preset--color--primary) !important;
+  color: #fff !important;
+}
+.grocery-and-organic-store-marquee-content p:before {
+    margin: 0;
+    padding: 0;
+    line-height: 15px;
+}
+/* -------------------- Custom Mega Menu Overrides -------------------- */
+/* Purpose: Simplify Max Mega Menu into a clean multi-level flyout (white background, hide descriptions, right-arrow indicators) */
+
+/* Hide description text produced by Mega Menu plugin */
+.mega-menu .mega-menu-description,
+.mega-description-group .mega-menu-description {
+  display: none !important;
+}
+
+/* Basic link appearance (scoped to Max Mega Menu output) */
+.max-mega-menu a.mega-menu-link,
+.mega-menu a.mega-menu-link {
+  display: block;
+  padding: 10px 16px;
+  color: #222222;
+  background: #ffffff;
+  text-decoration: none;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+.max-mega-menu a.mega-menu-link:focus,
+.max-mega-menu a.mega-menu-link:hover,
+.mega-menu a.mega-menu-link:focus,
+.mega-menu a.mega-menu-link:hover {
+  background: #f3f4f6;
+  color: #111111;
+}
+
+/* Top-level flyout submenu (appears below the parent) */
+.max-mega-menu li.mega-menu-item > ul.mega-sub-menu,
+.mega-menu li.mega-menu-item > ul.mega-sub-menu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  min-width: 220px;
+  display: none;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.04);
+  padding: 6px 0;
+  z-index: 9999;
+}
+
+/* Nested submenus fly out to the right */
+.max-mega-menu ul.mega-sub-menu ul.mega-sub-menu,
+.mega-menu ul.mega-sub-menu ul.mega-sub-menu {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  min-width: 220px;
+  display: none;
+}
+
+/* Show submenu on hover/focus (plugin JS will also manage aria states) */
+.max-mega-menu li.mega-menu-item:hover > ul.mega-sub-menu,
+.max-mega-menu li.mega-menu-item.mega-toggle-on > ul.mega-sub-menu,
+.max-mega-menu li.mega-menu-item:focus-within > ul.mega-sub-menu,
+.mega-menu li.mega-menu-item:hover > ul.mega-sub-menu,
+.mega-menu li.mega-menu-item:focus-within > ul.mega-sub-menu {
+  display: block;
+}
+
+/* Vertical stacking & spacing */
+.max-mega-menu ul.mega-sub-menu li.mega-menu-item,
+.mega-menu ul.mega-sub-menu li.mega-menu-item {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.max-mega-menu ul.mega-sub-menu a.mega-menu-link,
+.mega-menu ul.mega-sub-menu a.mega-menu-link {
+  padding: 8px 16px;
+}
+
+/* Right arrow indicator for parent items */
+.max-mega-menu li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after,
+.mega-menu li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after {
+  content: "\276F"; /* › */
+  display: inline-block;
+  margin-left: 8px;
+  color: #666666;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+/* Hide plugin thumbnails/icons if present */
+.max-mega-menu .mega-menu-image,
+.max-mega-menu .mega-thumb,
+.mega-menu .mega-menu-image,
+.mega-menu .mega-thumb {
+  display: none !important;
+}
+
+/* Mobile: let plugin handle mobile UI; fall back to stacked layout */
+
+/* ===== Vertical menu width adjustments + parent columns flex behavior ===== */
+/* Set a sane default width for vertical mega menu and smaller submenu width */
+.max-mega-menu.mega-vertical,
+.mega-menu.mega-vertical {
+  width: var(--mega-col-width) !important;
+  background: #1A2A47 !important; /* deep blue */
+  box-sizing: border-box;
+}
+
+.max-mega-menu.mega-vertical .mega-sub-menu,
+.mega-menu.mega-vertical .mega-sub-menu {
+  min-width: 160px !important;
+}
+
+/* Make parent WP Columns a reliable flex container and allow the left mega column to be fixed while the content column expands. */
+.wp-block-columns.is-layout-flex {
+  display: flex !important;
+  align-items: stretch;
+  gap: 1rem;
+}
+
+/* Default CSS variable for mega column width; JS will overwrite this on pages where the menu exists */
+:root {
+  --mega-col-width: 200px;
+}
+
+/* Marked left column (added by JS) becomes fixed width; other columns become flexible */
+.wp-block-columns.is-layout-flex > .wp-block-column.has-mega-column {
+  flex: 0 0 var(--mega-col-width) !important;
+  max-width: var(--mega-col-width) !important;
+  /* ensure the column background matches the menu to avoid a visible gap */
+  background: #1A2A47 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+.wp-block-columns.is-layout-flex > .wp-block-column:not(.has-mega-column) {
+  flex: 1 1 auto !important;
+  min-width: 0; /* allow content to shrink properly */
+}
+
+/* Ensure mega menu wrap fills its column */
+.wp-block-column .mega-menu-wrap {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* Ensure top-level menu links inside the left column inherit the blue background so no dark strip shows */
+.wp-block-column.has-mega-column .max-mega-menu.mega-vertical,
+.wp-block-column.has-mega-column .mega-menu.mega-vertical {
+  background: #1A2A47 !important;
+}
+
+/* Strong rules to force the wrap and UL to occupy the full left column and prevent any overlay gaps */
+.wp-block-column.has-mega-column {
+  background: #1A2A47 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box;
+}
+.wp-block-column.has-mega-column .mega-menu-wrap {
+  background: #1A2A47 !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.wp-block-column.has-mega-column .mega-menu-wrap > .max-mega-menu,
+.wp-block-column.has-mega-column .mega-menu-wrap > .mega-menu {
+  width: 100% !important;
+  max-width: var(--mega-col-width) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  background: #1A2A47 !important;
+  box-sizing: border-box !important;
+}
+.wp-block-column.has-mega-column .mega-menu-wrap > .max-mega-menu > li.mega-menu-item > a.mega-menu-link,
+.wp-block-column.has-mega-column .mega-menu-wrap > .mega-menu > li.mega-menu-item > a.mega-menu-link {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Hide the plugin close button inside the left column to avoid accidental overlaying visuals on desktop */
+.wp-block-column.has-mega-column .mega-close {
+  display: none !important;
+}
+
+/* Highest-priority enforcement for submenu widths to override plugin inline styles */
+.wp-block-column.has-mega-column .mega-menu-wrap .max-mega-menu.mega-vertical ul.mega-sub-menu,
+.wp-block-column.has-mega-column .mega-menu-wrap .mega-menu.mega-vertical ul.mega-sub-menu {
+  min-width: 160px !important;
+  width: 160px !important;
+  max-width: 160px !important;
+}
+@media (max-width: 800px) {
+  .max-mega-menu li.mega-menu-item > ul.mega-sub-menu,
+  .max-mega-menu ul.mega-sub-menu ul.mega-sub-menu,
+  .mega-menu li.mega-menu-item > ul.mega-sub-menu,
+  .mega-menu ul.mega-sub-menu ul.mega-sub-menu {
+    position: static;
+    left: auto;
+    top: auto;
+    box-shadow: none;
+    border: none;
+    display: block;
+  }
+}
+
+
+/* -------------------- Vertical layout + Orange/Blue theme -------------------- */
+/* Turn top-level menu into a vertical column and apply color scheme */
+.max-mega-menu.mega-vertical,
+.mega-menu.mega-vertical {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 200px; /* reduced from 240px for a tighter column */
+}
+/* Ensure container background covers full height (prevents bottom gap showing underlying color) */
+.max-mega-menu.mega-vertical,
+.mega-menu.mega-vertical { background: #1A2A47 !important; }
+
+/* Deep blue main menu background and white text */
+.max-mega-menu.mega-vertical > li > a.mega-menu-link,
+.mega-menu.mega-vertical > li > a.mega-menu-link {
+  background: #1A2A47; /* deep blue */
+  color: #ffffff;
+  border-right: 1px solid rgba(255,255,255,0.02);
+}
+
+/* Hover on main items: orange */
+.max-mega-menu.mega-vertical > li > a.mega-menu-link:hover,
+.mega-menu.mega-vertical > li > a.mega-menu-link:focus,
+.max-mega-menu.mega-vertical > li.mega-current-menu-item > a.mega-menu-link {
+  background: #FF8C00; /* orange */
+  color: #ffffff;
+}
+
+/* Submenu: white or very light background */
+.max-mega-menu.mega-vertical ul.mega-sub-menu,
+.mega-menu.mega-vertical ul.mega-sub-menu {
+  background: #ffffff;
+  color: #0b2340; /* deep-blue-like for submenu text */
+  min-width: 160px; /* tightened flyout width */
+}
+
+/* Submenu link default and hover */
+.max-mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link,
+.mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link {
+  color: #0b2340;
+  background: transparent;
+}
+.max-mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link:hover,
+.mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link:hover {
+  background: #FFF3E0; /* very light orange */
+  color: #0b2340;
+}
+
+/* Arrow indicators in orange */
+.max-mega-menu.mega-vertical li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after,
+.mega-menu.mega-vertical li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after {
+  color: #FF8C00;
+}
+
+/* Submenu border subtle */
+.max-mega-menu.mega-vertical ul.mega-sub-menu { border: 1px solid rgba(10,30,60,0.06); }
+
+/* Ensure nested submenus align to parent's right edge */
+.max-mega-menu.mega-vertical ul.mega-sub-menu ul.mega-sub-menu,
+.mega-menu.mega-vertical ul.mega-sub-menu ul.mega-sub-menu {
+  left: 100% !important;
+  top: 0 !important;
+}
+
+/* Accessibility: ensure focus visible */
+.max-mega-menu a.mega-menu-link:focus { outline: 2px solid rgba(255,140,0,0.25); }
+
+/* Responsive adjustments: when screen small, revert to default plugin mobile styles */
+@media (max-width: 800px) {
+  .max-mega-menu.mega-vertical,
+  .mega-menu.mega-vertical { width: auto; display: block; }
+  .max-mega-menu.mega-vertical > li > a.mega-menu-link,
+  .mega-menu.mega-vertical > li > a.mega-menu-link { background: none; color: inherit; }
+}
+
+/* Strong overrides for vertical behavior and coloring to beat plugin defaults */
+/* Force main items to deep blue and hover to orange */
+.max-mega-menu.mega-vertical > li.mega-menu-item > a.mega-menu-link,
+.mega-menu.mega-vertical > li.mega-menu-item > a.mega-menu-link {
+  background: #1A2A47 !important;
+  color: #ffffff !important;
+}
+.max-mega-menu.mega-vertical > li.mega-menu-item > a.mega-menu-link:hover,
+.mega-menu.mega-vertical > li.mega-menu-item > a.mega-menu-link:focus,
+.max-mega-menu.mega-vertical > li.mega-current-menu-item > a.mega-menu-link {
+  background: #FF8C00 !important;
+  color: #ffffff !important;
+}
+
+/* For vertical menu, make child submenus fly out to the right of the parent column */
+.max-mega-menu.mega-vertical > li.mega-menu-item > ul.mega-sub-menu,
+.mega-menu.mega-vertical > li.mega-menu-item > ul.mega-sub-menu {
+  position: absolute !important;
+  left: 100% !important;
+  top: 0 !important;
+  min-width: 260px !important;
+  display: none !important;
+  background: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06) !important;
+  border: 1px solid rgba(10,30,60,0.06) !important;
+  z-index: 99999 !important;
+}
+
+/* Nested submenus also to the right */
+.max-mega-menu.mega-vertical ul.mega-sub-menu ul.mega-sub-menu,
+.mega-menu.mega-vertical ul.mega-sub-menu ul.mega-sub-menu {
+  left: 100% !important;
+  top: 0 !important;
+  position: absolute !important;
+  display: none !important;
+}
+
+/* Show submenu on hover/focus with high specificity */
+.max-mega-menu.mega-vertical li.mega-menu-item:hover > ul.mega-sub-menu,
+.max-mega-menu.mega-vertical li.mega-menu-item:focus-within > ul.mega-sub-menu,
+.max-mega-menu.mega-vertical li.mega-menu-item.mega-toggle-on > ul.mega-sub-menu,
+.mega-menu.mega-vertical li.mega-menu-item:hover > ul.mega-sub-menu,
+.mega-menu.mega-vertical li.mega-menu-item:focus-within > ul.mega-sub-menu,
+.mega-menu.mega-vertical li.mega-menu-item.mega-toggle-on > ul.mega-sub-menu {
+  display: block !important;
+}
+
+/* Submenu links coloring and hover */
+.max-mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link,
+.mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link {
+  color: #0b2340 !important;
+  background: transparent !important;
+}
+.max-mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link:hover,
+.mega-menu.mega-vertical ul.mega-sub-menu a.mega-menu-link:hover {
+  background: #FFF3E0 !important;
+  color: #0b2340 !important;
+}
+
+/* Ensure arrow indicator visible and orange */
+.max-mega-menu.mega-vertical li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after,
+.mega-menu.mega-vertical li.mega-menu-item-has-children > a.mega-menu-link > .mega-indicator::after {
+  color: #FF8C00 !important;
+}
+
+/* Prevent plugin rules from clipping overflow */
+.max-mega-menu.mega-vertical,
+.mega-menu.mega-vertical { overflow: visible !important; }
