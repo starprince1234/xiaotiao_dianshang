@@ -2,8 +2,11 @@
 
 Xiaotiao Dianshang 是一个基于 TemplateHouse「Grocery and Organic Store」二次整理的 WordPress 区块主题，面向 WooCommerce 电商站点使用。项目包含完整站点编辑模板、WooCommerce 商品/购物车/结账模板、区块样板、颜色风格变体，以及登录注册和 Mega Menu 的本地定制。
 
+线上站点：https://bigtallplus.com/
+
 ## 目录
 
+- [线上站点](#线上站点)
 - [功能特性](#功能特性)
 - [技术栈](#技术栈)
 - [项目结构](#项目结构)
@@ -20,6 +23,10 @@ Xiaotiao Dianshang 是一个基于 TemplateHouse「Grocery and Organic Store」�
 - [常见问题](#常见问题)
 - [贡献指南](#贡献指南)
 - [License](#license)
+
+## 线上站点
+
+当前主题对应的线上站点为：https://bigtallplus.com/
 
 ## 功能特性
 
@@ -208,6 +215,8 @@ wp theme activate grocery-and-organic-store
 如需打包上传 WordPress 后台，可在仓库父目录压缩主题目录，并排除 `.git/`、`.vscode/`、`.env`、`portfolio-output/`、日志、数据库和私有配置。
 
 ## 部署
+
+当前线上站点：https://bigtallplus.com/
 
 当前项目暂未提供固定部署流程。部署时请先配置 WordPress 环境和必要插件，再将主题目录上传到：
 
